@@ -277,7 +277,7 @@ class SpartaApp:
         norm_flux_err = self.norm_averaged_flux * f_err
 
         # Correlation of reconstructed spectra and sources
-        norm_flux_A = self.norm_averaged_flux * (self.sa_signal - max(d1, d2)) / sep
+        norm_flux_A = self.norm_averaged_flux * (self.sa_signal - min(d1, d2)) / sep
         norm_flux_B = self.norm_averaged_flux - norm_flux_A
 
         if d1 > d2:
